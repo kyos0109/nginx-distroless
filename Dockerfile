@@ -1,4 +1,4 @@
-FROM nginx:1.18.0 as base
+FROM nginx:1.28.0 as base
 
 # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 ARG TIME_ZONE
